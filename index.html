@@ -1,1 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <meta name="description" content="COREVA Business Solutions — building business, technology and community impact through COREVA, Velora Digital, Velora Tap and Rijal Al-Fajr." />
+  <title>COREVA Business Solutions | Building What Matters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0c1422;--panel:#121d2d;--line:rgba(255,255,255,.16);--muted:#b9c1ce;--gold:#d9b477;--white:#f8f9fc;--max:1500px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(94%,var(--max));margin:auto}
+    .hero{position:relative;min-height:100vh;isolation:isolate;overflow:hidden;background:#101827}
+    .hero:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(8,16,29,.97) 0%,rgba(8,16,29,.76) 35%,rgba(8,16,29,.22) 72%,rgba(8,16,29,.5) 100%),linear-gradient(0deg,#0c1422 0%,transparent 38%),url("Cinematic Coastal City Sunset.png") center/cover no-repeat}
+    .hero:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 68% 32%,transparent 0 22%,rgba(7,13,23,.12) 62%,rgba(7,13,23,.48) 100%);pointer-events:none}
+    header{height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative;z-index:10}
+    .brand{display:flex;align-items:center;gap:12px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.13em;font-size:23px;white-space:nowrap}.brand-mark{width:43px;height:43px;border:2px solid #e8edf5;border-radius:50% 50% 50% 12%;display:grid;place-items:center;font-size:22px;transform:rotate(-12deg)}.brand small{display:block;font:500 9px "DM Sans";letter-spacing:.34em;margin-top:-3px}
+    nav{display:flex;align-items:center;gap:clamp(15px,2.3vw,36px);font-size:14px;color:#f0f2f6}nav a{opacity:.9;transition:.2s}nav a:hover,nav a.active{color:var(--gold)}
+    .nav-cta,.btn{border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:12px 20px;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:14px;transition:.25s;cursor:pointer}.nav-cta:hover,.btn-outline:hover{background:#fff;color:#101827}.menu-btn{display:none;background:transparent;color:white;border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:22px}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:38px;align-items:center;padding:36px 0 22px}
+    .eyebrow{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:700;color:#e9dfcf;display:flex;align-items:center;gap:18px}.eyebrow:after{content:"";height:1px;width:70px;background:var(--gold)}
+    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.08;margin:0}h1{font-size:clamp(38px,5.1vw,72px);max-width:900px;letter-spacing:-.045em;margin:22px 0 18px;font-weight:800}h1 em{font-style:normal;color:var(--gold)}.intro{font-size:17px;color:#d0d5df;max-width:590px;margin:0 0 25px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap}.btn-light{background:#f7f8fb;color:#101827;border-color:#f7f8fb}.btn-light:hover{background:var(--gold);border-color:var(--gold)}.btn-outline{background:rgba(10,18,30,.25);color:white}
+    .founder{align-self:stretch;min-height:480px;border:1px solid rgba(255,255,255,.32);border-radius:24px;overflow:hidden;position:relative;background:rgba(10,18,29,.32);box-shadow:0 24px 80px #0005}
+    .founder img{width:100%;height:100%;min-height:480px;object-fit:cover;object-position:center 18%;display:block;filter:saturate(.88)}
+    .founder:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(5,10,18,.97))}
+    .founder-info{position:absolute;z-index:1;bottom:24px;left:25px;right:22px}.founder-info .eyebrow{color:var(--gold);font-size:10px;letter-spacing:.28em}.founder-info .eyebrow:after{display:none}.founder h2{font-size:29px;margin:12px 0 8px}.founder p{color:#d3d8e1;font-size:13px;margin:0;max-width:260px}
+    .venture-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:10px 0 22px}
+    .venture{min-height:170px;border:1px solid var(--line);border-radius:20px;padding:20px;background:linear-gradient(135deg,rgba(18,35,56,.9),rgba(12,20,34,.8));position:relative;overflow:hidden;transition:.3s;display:flex;flex-direction:column;justify-content:space-between}
+    .venture:nth-child(2){background:linear-gradient(135deg,rgba(53,26,88,.9),rgba(17,19,39,.9))}.venture:nth-child(3){background:linear-gradient(135deg,rgba(50,57,65,.9),rgba(12,20,34,.9))}.venture:nth-child(4){background:linear-gradient(135deg,rgba(16,57,48,.92),rgba(12,25,30,.9))}
+    .venture:hover{transform:translateY(-5px);border-color:rgba(217,180,119,.7)}.venture h3{font-size:19px;letter-spacing:.03em}.venture p{font-size:13px;color:#d0d6df;max-width:260px;margin:12px 0 0}.venture .arrow{position:absolute;right:16px;bottom:15px;width:34px;height:34px;border:1px solid #ffffff55;border-radius:50%;display:grid;place-items:center}
+    .stats{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 12px;margin-bottom:24px}.stat{display:flex;align-items:center;gap:12px;color:#e8ebf1}.stat b{display:block;font:800 22px Manrope}.stat span{font-size:12px;color:#c4cbd5}.stat-icon{font-size:25px;color:var(--gold)}
+    section.content-section{padding:90px 0;scroll-margin-top:20px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:34px}.section-head h2{font-size:clamp(32px,4vw,48px);margin-top:12px}.section-head p{color:var(--muted);max-width:520px;margin:0}.section-label{font-size:11px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase;font-weight:700}
+    .services{background:linear-gradient(135deg,#101a2a,#0b1320);border:1px solid rgba(255,255,255,.08);border-radius:30px;padding:44px;margin-top:12px}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.service{padding:24px;border:1px solid var(--line);border-radius:18px;background:#ffffff08}.service .symbol{font-size:25px;color:var(--gold)}.service h3{font-size:18px;margin:16px 0 9px}.service p{font-size:13px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about-copy h2{font-size:clamp(32px,4vw,48px);margin:12px 0 20px}.about-copy p{color:var(--muted)}.about-photo{height:440px;border-radius:25px;overflow:hidden;border:1px solid var(--line)}.about-photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{border:1px solid var(--line);border-radius:18px;padding:25px;background:linear-gradient(145deg,#17263a,#101827)}.project h3{font-size:20px;margin:12px 0}.project p{color:var(--muted);font-size:14px}.tag{display:inline-block;color:var(--gold);font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+    .leadership{background:linear-gradient(110deg,#172337,#0d1625);border:1px solid var(--line);border-radius:26px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:28px}.leadership h2{font-size:clamp(28px,4vw,42px);margin:12px 0}.leadership p{color:var(--muted);max-width:620px}
+    .contact{background:#101a2a;border:1px solid var(--line);border-radius:28px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact h2{font-size:42px;margin:12px 0}.contact p{color:var(--muted)}.contact-actions{display:flex;flex-wrap:wrap;gap:12px;align-content:center}.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.socials a{border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:12px;transition:.2s}.socials a:hover{border-color:var(--gold);color:var(--gold)}
+    footer{padding:28px 0;color:#9fa9b8;font-size:12px;border-top:1px solid var(--line);margin-top:70px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#f6f7fa;color:#101827;padding:12px 18px;border-radius:999px;z-index:99;font-size:13px;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:1000px){.hero-grid{grid-template-columns:minmax(0,1fr) 280px}.venture-grid{grid-template-columns:repeat(2,1fr)}.service-grid{grid-template-columns:repeat(2,1fr)}nav{gap:13px;font-size:12px}.founder,.founder img{min-height:430px}}
+    @media(max-width:760px){header{height:72px}.brand{font-size:18px}.brand-mark{width:36px;height:36px}.menu-btn{display:block}nav{display:none;position:absolute;top:66px;left:0;right:0;padding:18px;background:#101a2a;border:1px solid var(--line);border-radius:16px;flex-direction:column;align-items:stretch;font-size:15px}nav.open{display:flex}nav a{padding:8px}.nav-cta{display:none}.hero-grid{grid-template-columns:1fr;padding-top:35px}.founder{min-height:430px;max-width:390px;width:100%;margin:10px auto}.founder img{min-height:430px}.hero:before{background:linear-gradient(90deg,rgba(8,16,29,.88),rgba(8,16,29,.42)),linear-gradient(0deg,#0c1422 0%,transparent 55%),url("Cinematic Coastal City Sunset.png") center/cover no-repeat}.venture-grid{grid-template-columns:1fr 1fr}.stats{display:grid;grid-template-columns:1fr 1fr}.section-head{display:block}.section-head p{margin-top:18px}.services{padding:25px}.about-grid,.contact{grid-template-columns:1fr}.about-photo{height:380px}.projects{grid-template-columns:1fr}.leadership{display:block;padding:28px}.leadership .btn{margin-top:10px}}
+    @media(max-width:430px){.venture-grid,.service-grid{grid-template-columns:1fr}.venture{min-height:145px}.stat b{font-size:18px}.hero h1{font-size:39px}.intro{font-size:15px}.contact{padding:25px}.contact h2{font-size:34px}}
+  </style>
+</head>
+<body>
+  <div class="hero" id="home">
+    <div class="wrap">
+      <header>
+        <a class="brand" href="#home" aria-label="COREVA home"><span class="brand-mark">C</span><span>COREVA<small>BUSINESS SOLUTIONS</small></span></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav id="mainNav">
+          <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#companies">Our Companies</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a>
+        </nav>
+        <a class="nav-cta" href="#contact">Get in Touch <span>↗</span></a>
+      </header>
 
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">COREVA BUSINESS SOLUTIONS</div>
+          <h1>A Multi-Venture Business Group Building Business, Technology and <em>Community Impact.</em></h1>
+          <p class="intro">From digital solutions to smart business tools and community initiatives, we create meaningful ventures that build value, people and a better tomorrow.</p>
+          <div class="actions">
+            <a class="btn btn-light" href="#companies">Explore Our Ventures <span>→</span></a>
+            <a class="btn btn-outline" href="#about"><span>▷</span> Discover Our Story</a>
+          </div>
+        </div>
+        <aside class="founder reveal">
+          <img src="Full-Length Charcoal Suit Portrait Outdoors.png" alt="Aboobakker Fahiz, Founder and CEO" />
+          <div class="founder-info"><div class="eyebrow">FOUNDER &amp; CEO</div><h2>Aboobakker Fahiz</h2><p>Entrepreneur, technology builder and community initiative founder from Mangalore.</p></div>
+        </aside>
+      </div>
+
+      <div class="venture-grid reveal" id="companies">
+        <a class="venture" href="#about"><div><h3>◈ COREVA</h3><p>Business solutions, strategic ventures and a growing multi-sector ecosystem.</p></div><span class="arrow">↗</span></a>
+        <a class="venture" href="#services"><div><h3>✦ VELORA DIGITAL</h3><p>Websites, applications, digital experiences and business automation.</p></div><span class="arrow">↗</span></a>
+        <a class="venture" href="#services"><div><h3>◇ VELORA TAP</h3><p>Smart NFC cards, digital business profiles and QR-powered solutions.</p></div><span class="arrow">↗</span></a>
+        <a class="venture" href="#community"><div><h3>☾ RIJAL AL-FAJR</h3><p>A community initiative encouraging young people towards Fajr congregation.</p></div><span class="arrow">↗</span></a>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat"><span class="stat-icon">▣</span><div><b>4</b><span>Ventures &amp; initiatives</span></div></div>
+        <div class="stat"><span class="stat-icon">◇</span><div><b>Multi-sector</b><span>Business &amp; technology</span></div></div>
+        <div class="stat"><span class="stat-icon">◎</span><div><b>Mangalore</b><span>Dakshina Kannada, India</span></div></div>
+        <div class="stat"><span class="stat-icon">✧</span><div><b>Community</b><span>Purpose-led initiatives</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section class="content-section reveal" id="services">
+      <div class="services">
+        <div class="section-head"><div><div class="section-label">OUR SERVICES</div><h2>What We Do</h2></div><p>End-to-end solutions across business, technology and community development through our group of ventures.</p></div>
+        <div class="service-grid">
+          <article class="service"><div class="symbol">⌘</div><h3>Digital Development</h3><p>Business websites, web applications, e-commerce experiences and custom software.</p></article>
+          <article class="service"><div class="symbol">⌁</div><h3>Smart Business Tools</h3><p>NFC business cards, QR experiences, digital profiles and review solutions.</p></article>
+          <article class="service"><div class="symbol">◈</div><h3>Business Solutions</h3><p>Digital transformation, workflow improvement and practical business technology.</p></article>
+          <article class="service"><div class="symbol">☾</div><h3>Community Initiatives</h3><p>Purpose-driven programmes that encourage participation, connection and positive impact.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section about-grid reveal" id="about">
+      <div class="about-copy"><div class="section-label">ABOUT COREVA</div><h2>Different ventures.<br><span style="color:var(--gold)">One shared vision.</span></h2><p>COREVA Business Solutions brings together business, digital innovation and community-focused initiatives. Each venture has its own identity and purpose, while contributing to a wider vision of creating useful solutions and meaningful impact.</p><p>Based in Mangalore, Dakshina Kannada, we are building a growing ecosystem with a focus on thoughtful execution, technology and long-term value.</p><a class="btn btn-outline" href="#companies">Explore Our Ventures →</a></div>
+      <div class="about-photo"><img src="Full-Length Charcoal Suit Portrait Outdoors.png" alt="Founder Aboobakker Fahiz" loading="lazy"></div>
+    </section>
+
+    <section class="content-section reveal" id="projects">
+      <div class="section-head"><div><div class="section-label">OUR WORK</div><h2>Ventures in Motion</h2></div><p>Explore the work and initiatives taking shape across our business and community ecosystem.</p></div>
+      <div class="projects">
+        <article class="project"><span class="tag">Digital technology</span><h3>Velora Digital</h3><p>Digital platforms, websites and tailored technology experiences for businesses.</p><a href="#contact">Discuss a project →</a></article>
+        <article class="project"><span class="tag">Smart solutions</span><h3>Velora Tap</h3><p>Connected NFC and QR tools that help businesses share information and connect with customers.</p><a href="#contact">Explore smart solutions →</a></article>
+        <article class="project" id="community"><span class="tag">Community initiative</span><h3>Rijal Al-Fajr</h3><p>A Dakshina Kannada initiative supporting boys, families and mosques in building a connection with Fajr prayer.</p><a href="https://www.instagram.com/rijalalfajr.dk/" target="_blank" rel="noopener">Visit initiative ↗</a></article>
+      </div>
+    </section>
+
+    <section class="content-section reveal" id="leadership">
+      <div class="leadership"><div><div class="section-label">LEADERSHIP</div><h2>Founder &amp; CEO<br>Aboobakker Fahiz</h2><p>Building ventures across business and technology while supporting community-focused initiatives in Dakshina Kannada.</p></div><a class="btn btn-light" href="#contact">Connect with the Founder ↗</a></div>
+    </section>
+
+    <section class="content-section reveal" id="contact">
+      <div class="contact">
+        <div><div class="section-label">LET'S CONNECT</div><h2>Have a project<br>or an idea?</h2><p>Contact COREVA Business Solutions to learn more about our ventures, services or possible collaborations.</p><div class="socials" id="socialLinks"></div></div>
+        <div class="contact-actions">
+          <a class="btn btn-light" id="whatsappBtn" href="#" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+          <a class="btn btn-outline" id="callBtn" href="#">Call Us ↗</a>
+          <a class="btn btn-outline" href="mailto:admin@coreva.in?subject=Business%20Enquiry">Email Us ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-row"><span>© <span id="year"></span> COREVA Business Solutions. All rights reserved.</span><span>Building Business · Technology · Community Impact</span><a href="#home">Back to top ↑</a></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /*
+      CONTACT DETAILS
+      Confirmed previously shared COREVA WhatsApp number: +91 80885 90273.
+      Instagram handles not previously confirmed are linked to an Instagram search
+      so no incorrect profile URL is invented. Replace each searchUrl with the
+      exact profile URL when you have it.
+    */
+    const SITE_CONFIG = {
+      phoneDisplay: "+91 80885 90273",
+      phoneDigits: "918088590273",
+      whatsappMessage: "Hello, I would like to know more about COREVA Business Solutions, your companies and services. Please share more information.",
+      socials: [
+        { label: "COREVA Instagram", searchUrl: "https://www.google.com/search?q=COREVA+Business+Solutions+Instagram" },
+        { label: "Velora Digital Instagram", searchUrl: "https://www.google.com/search?q=Velora+Digital+Instagram" },
+        { label: "Velora Tap Instagram", searchUrl: "https://www.google.com/search?q=Velora+Tap+Instagram" },
+        { label: "Rijal Al-Fajr Instagram", url: "https://www.instagram.com/rijalalfajr.dk/" },
+        { label: "Fahiz Official Instagram", searchUrl: "https://www.google.com/search?q=Fahiz+Official+Instagram" }
+      ]
+    };
+
+    const waURL = `https://wa.me/${SITE_CONFIG.phoneDigits}?text=${encodeURIComponent(SITE_CONFIG.whatsappMessage)}`;
+    document.getElementById("whatsappBtn").href = waURL;
+    document.getElementById("callBtn").href = `tel:+${SITE_CONFIG.phoneDigits}`;
+    document.getElementById("callBtn").setAttribute("aria-label", `Call ${SITE_CONFIG.phoneDisplay}`);
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const socials = document.getElementById("socialLinks");
+    SITE_CONFIG.socials.forEach(item => {
+      const link = document.createElement("a");
+      link.href = item.url || item.searchUrl;
+      link.textContent = item.label + " ↗";
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      socials.appendChild(link);
+    });
+
+    const menuBtn = document.getElementById("menuBtn");
+    const nav = document.getElementById("mainNav");
+    menuBtn.addEventListener("click", () => {
+      const opened = nav.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(opened));
+      menuBtn.textContent = opened ? "×" : "☰";
+    });
+    nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      nav.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
+    }));
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener("click", event => {
+        const target = document.querySelector(link.getAttribute("href"));
+        if (target) {
+          event.preventDefault();
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
